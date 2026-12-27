@@ -54,3 +54,7 @@ The project documentation is available in the repository as `Expense Tracker Doc
 ## Developed As
 
 Java Mini Project – Expense Tracker
+
+## Execution Demo
+
+[Watch / Download the Expense Tracker Execution Recording](https://github.com/sahithib20/Expense-Tracker/releases/tag/v1.0)
